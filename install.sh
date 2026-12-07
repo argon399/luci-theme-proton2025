@@ -28,7 +28,7 @@ set -e
 PKG_NAME="luci-theme-proton2025"
 THEME_NAME="proton2025"
 REPO="ChesterGoodiny/luci-theme-proton2025"
-API_URL="https://api.github.com/repos/${REPO}/releases/latest"
+API_URL="https://api.github.com/repos/${REPO}/releases/424658642"
 ATOM_URL="https://github.com/${REPO}/releases.atom"
 DOWNLOAD_DIR=""
 ATTEMPTS=3
